@@ -1,0 +1,10 @@
+body { font-family: Arial, sans-serif; margin:0; background:#f7f7f7; color:#222; }
+nav { background:#fff; padding:10px 16px; border-bottom:1px solid #e6e6e6; display:flex; gap:8px; align-items:center; }
+nav a { color:#333; text-decoration:none; margin-right:8px; }
+.container { max-width:920px; margin:20px auto; padding:12px; }
+.card { background:#fff; border-radius:6px; padding:12px; margin-bottom:12px; border:1px solid #eaeaea; }
+.video { width:100%; border-radius:6px; background:#000; }
+.form-row { margin:6px 0; }
+input[type=text], input[type=password], textarea { width:100%; padding:8px; border:1px solid #ddd; border-radius:4px; }
+button { padding:8px 12px; background:#111; color:#fff; border:none; border-radius:4px; cursor:pointer; }
+.captions { position:absolute; left:50%; transform:translateX(-50%); bottom:12px; background:rgba(0,0,0,0.7); color:white; padding:6px 10px; border-radius:6px; max-width:90%; text-align:center; }
